@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="JackMere · 业务系统测试产品研发 · 信创环境适配 · AI Agent 工程">
+  <img src="assets/hero.svg?v=3" width="100%" alt="JackMere · 业务系统测试产品研发 · 信创环境适配 · AI Agent 工程">
 </div>
 
 <br>
