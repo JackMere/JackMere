@@ -58,24 +58,24 @@
     <rect x="72" y="132" width="120" height="4" rx="2" fill="url(#rule)"/>
 
     <text x="72" y="174" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif"
-          font-size="21" font-weight="500" fill="#c3d0e8">金融业务系统测试　·　信创环境适配　·　AI Agent 工程</text>
+          font-size="21" font-weight="500" fill="#c3d0e8">业务系统测试产品研发　·　信创环境适配　·　AI Agent 工程</text>
 
     <text x="72" y="208" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif"
           font-size="14.5" fill="#7c8db0" letter-spacing="0.4">业务分析与测试架构　·　自动化实践　·　开源项目归档</text>
 
     <!-- 底部标签 -->
     <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#9fb0cf">
-      <rect x="72" y="232" width="118" height="26" rx="13" fill="#6366f1" fill-opacity="0.16" stroke="#6366f1" stroke-opacity="0.45"/>
-      <text x="131" y="249" text-anchor="middle" fill="#c7d2fe">业务系统测试</text>
+      <rect x="72" y="232" width="160" height="26" rx="13" fill="#6366f1" fill-opacity="0.16" stroke="#6366f1" stroke-opacity="0.45"/>
+      <text x="152" y="249" text-anchor="middle" fill="#c7d2fe">业务系统测试产品研发</text>
 
-      <rect x="198" y="232" width="118" height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.38"/>
-      <text x="257" y="249" text-anchor="middle" fill="#a5f3fc">信创环境适配</text>
+      <rect x="242" y="232" width="118" height="26" rx="13" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.38"/>
+      <text x="301" y="249" text-anchor="middle" fill="#a5f3fc">信创环境适配</text>
 
-      <rect x="324" y="232" width="126" height="26" rx="13" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.42"/>
-      <text x="387" y="249" text-anchor="middle" fill="#c7d2fe">AI Agent 工程</text>
+      <rect x="370" y="232" width="126" height="26" rx="13" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.42"/>
+      <text x="433" y="249" text-anchor="middle" fill="#c7d2fe">AI Agent 工程</text>
 
-      <rect x="458" y="232" width="104" height="26" rx="13" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.38"/>
-      <text x="510" y="249" text-anchor="middle" fill="#bae6fd">自动化实践</text>
+      <rect x="506" y="232" width="104" height="26" rx="13" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.38"/>
+      <text x="558" y="249" text-anchor="middle" fill="#bae6fd">自动化实践</text>
     </g>
   </g>
 
