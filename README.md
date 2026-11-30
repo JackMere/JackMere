@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=1">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=1">
-    <img src="assets/hero-dark.svg?v=1" width="100%" alt="JackMere · 业务系统测试产品研发 · 信创环境适配 · AI Agent 工程 · 个人产品与自动化">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=2">
+    <img src="assets/hero-dark.svg?v=2" width="100%" alt="JackMere · 业务系统测试产品研发 · 信创环境适配 · AI Agent 工程 · 个人产品与自动化">
   </picture>
 
   <br>
