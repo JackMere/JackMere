@@ -30,7 +30,7 @@
 
 ### 🤖 AI Agent 工程
 
-把大模型接进真实工作流：检索增强、工具调用、多机协同。关注可观测性与失败重试，而不是只跑一次 demo。
+把大模型接进真实工作流：检索增强、工具调用、知识图谱、多机协同。关注可观测性与失败重试，而不是只跑一次 demo。
 
 <sub>关注点：不是模型有多强，而是能否**稳定跑完一件真实的事**。</sub>
 
@@ -53,7 +53,19 @@
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
+
+**🧠**<br>
+**[flowbench-public](https://github.com/JackMere/flowbench-public)**
+
+<sub>自托管的 AI 协作式个人工作台<br>任务看板 + 笔记库 + 语义知识图谱 + RAG 问答<br>脱敏发布版，可直接跑起来</sub>
+
+<img src="https://img.shields.io/badge/Flask-后端-6366f1?style=flat-square&labelColor=0f172a">
+<img src="https://img.shields.io/badge/Vue3-前端-22d3ee?style=flat-square&labelColor=0f172a">
+<img src="https://img.shields.io/badge/MIT-协议-94a3b8?style=flat-square&labelColor=0f172a">
+
+</td>
+<td width="50%" valign="top" align="center">
 
 **📚**<br>
 **[opensource-collection](https://github.com/JackMere/opensource-collection)**
@@ -65,7 +77,9 @@
 <img src="https://img.shields.io/badge/Markdown-维护-38bdf8?style=flat-square&labelColor=0f172a">
 
 </td>
-<td width="33%" valign="top" align="center">
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
 
 **🎙**<br>
 **[hermes-migpt-home-assistant](https://github.com/JackMere/hermes-migpt-home-assistant)**
@@ -77,7 +91,7 @@
 <img src="https://img.shields.io/badge/PowerShell-脚本-22d3ee?style=flat-square&labelColor=0f172a">
 
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 **⌚**<br>
 **[huawei-health-hacs](https://github.com/JackMere/huawei-health-hacs)**
@@ -127,13 +141,13 @@
 
 <div align="center">
 
-<sub><b>语言与框架</b></sub><br><img src="https://img.shields.io/badge/Java-6366f1?style=for-the-badge&logo=openjdk&logoColor=white"><img src="https://img.shields.io/badge/Python-6366f1?style=for-the-badge&logo=python&logoColor=white"><img src="https://img.shields.io/badge/C%2B%2B-6366f1?style=for-the-badge&logo=cplusplus&logoColor=white"><img src="https://img.shields.io/badge/Vue-6366f1?style=for-the-badge&logo=vuedotjs&logoColor=white"><img src="https://img.shields.io/badge/Shell-6366f1?style=for-the-badge&logo=gnubash&logoColor=white">
+<sub><b>语言与框架</b></sub><br><img src="https://img.shields.io/badge/Java-6366f1?style=for-the-badge&logo=openjdk&logoColor=white"><img src="https://img.shields.io/badge/Python-6366f1?style=for-the-badge&logo=python&logoColor=white"><img src="https://img.shields.io/badge/C%2B%2B-6366f1?style=for-the-badge&logo=cplusplus&logoColor=white"><img src="https://img.shields.io/badge/Vue-6366f1?style=for-the-badge&logo=vuedotjs&logoColor=white"><img src="https://img.shields.io/badge/Flask-6366f1?style=for-the-badge&logo=flask&logoColor=white"><img src="https://img.shields.io/badge/Shell-6366f1?style=for-the-badge&logo=gnubash&logoColor=white">
 
 <sub><b>数据与存储</b></sub><br><img src="https://img.shields.io/badge/MySQL-38bdf8?style=for-the-badge&logo=mysql&logoColor=white"><img src="https://img.shields.io/badge/Redis-38bdf8?style=for-the-badge&logo=redis&logoColor=white"><img src="https://img.shields.io/badge/SQL-38bdf8?style=for-the-badge"><img src="https://img.shields.io/badge/数据迁移-38bdf8?style=for-the-badge">
 
 <sub><b>环境与基础设施</b></sub><br><img src="https://img.shields.io/badge/Linux-22d3ee?style=for-the-badge&logo=linux&logoColor=white"><img src="https://img.shields.io/badge/ARM64-22d3ee?style=for-the-badge"><img src="https://img.shields.io/badge/Docker-22d3ee?style=for-the-badge&logo=docker&logoColor=white"><img src="https://img.shields.io/badge/Nginx-22d3ee?style=for-the-badge&logo=nginx&logoColor=white"><img src="https://img.shields.io/badge/Git-22d3ee?style=for-the-badge&logo=git&logoColor=white"><img src="https://img.shields.io/badge/离线部署-22d3ee?style=for-the-badge">
 
-<sub><b>AI 与自动化</b></sub><br><img src="https://img.shields.io/badge/LLM-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/MCP-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/RAG-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/Agent-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/Home%20Assistant-818cf8?style=for-the-badge&logo=homeassistant&logoColor=white">
+<sub><b>AI 与自动化</b></sub><br><img src="https://img.shields.io/badge/LLM-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/MCP-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/RAG-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/知识图谱-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/Agent-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/Home%20Assistant-818cf8?style=for-the-badge&logo=homeassistant&logoColor=white">
 
 </div>
 
