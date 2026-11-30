@@ -1,172 +1,127 @@
 <div align="center">
-  <img src="assets/hero.svg?v=3" width="100%" alt="JackMere · 业务系统测试产品研发 · 信创环境适配 · AI Agent 工程">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=1">
+    <img src="assets/hero-dark.svg?v=1" width="100%" alt="JackMere · 业务系统测试产品研发 · 信创环境适配 · AI Agent 工程 · 个人产品与自动化">
+  </picture>
+
+  <br>
+
+  <sub>
+    <a href="https://github.com/JackMere/MoRead-Product"><b>墨读 MoRead</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/JackMere/flowbench-public"><b>FlowBench</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/JackMere/opensource-collection"><b>开源归档库 (43)</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/JackMere/huawei-health-hacs"><b>华为健康 HACS</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/JackMere/hermes-migpt-home-assistant"><b>小爱 × Hermes × HA</b></a>
+  </sub>
 </div>
 
 <br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏦 业务系统测试产品研发
-
-负责业务系统测试平台的产品研发：把业务规则变更转化为可执行的测试能力，把规则条文拆成**可验证的业务分支**，让非技术的业务与客服同事也能看懂、能自查。
-
-<sub>关注点：规则变更如何真正落到流程里，而不只是验证功能跑通。</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🖥 信创环境适配
-
-国产化环境下的应用迁移、离线部署与中间件适配。从依赖梳理到离线包制作，把「能不能跑」变成「能不能长期稳」。
-
-<sub>信创的坑往往不在功能，而在**依赖、时区、字符集和离线包**。</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI Agent 工程
-
-把大模型接进真实工作流：检索增强、工具调用、知识图谱、多机协同。关注可观测性与失败重试，而不是只跑一次 demo。
-
-<sub>关注点：不是模型有多强，而是能否**稳定跑完一件真实的事**。</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 自动化实践
-
-智能家居自动化、脚本与运维小工具。把重复动作交给机器，把判断留给人。
-
-<sub>踩过的坑都会写清根因，**包括没打通的那部分**。</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 在维护的项目
-
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-
-**🎵**<br>
-**[HMusicHall](https://github.com/JackMere/HMusicHall)**
-
-<sub>Go + WebView2 桌面音乐播放器<br>华为音乐直连 · 3D 声场投影歌词<br>10 段 EQ · 桌面萌猫 · 单文件直装</sub>
-
-<img src="https://img.shields.io/badge/AGPL3-协议-94a3b8?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/Go-内核-6366f1?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/Windows-桌面-22d3ee?style=flat-square&labelColor=0f172a">
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🧠**<br>
-**[flowbench-public](https://github.com/JackMere/flowbench-public)**
-
-<sub>自托管的 AI 协作式个人工作台<br>看板 + 笔记库 + 语义知识图谱 + RAG<br>脱敏发布版，可直接跑起来</sub>
-
-<img src="https://img.shields.io/badge/Flask-后端-6366f1?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/Vue3-前端-22d3ee?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/MIT-协议-94a3b8?style=flat-square&labelColor=0f172a">
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**📚**<br>
-**[opensource-collection](https://github.com/JackMere/opensource-collection)**
-
-<sub>开源项目归档库<br>双轴分类 + 每项一篇深度详情页<br>覆盖开发工具 / AI / 运维 / 客户端</sub>
-
-<img src="https://img.shields.io/badge/44-个项目-6366f1?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/MIT-协议-94a3b8?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/Markdown-维护-38bdf8?style=flat-square&labelColor=0f172a">
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top" align="center">
-
-**🎙**<br>
-**[hermes-migpt-home-assistant](https://github.com/JackMere/hermes-migpt-home-assistant)**
-
-<sub>云端 AI 接入家庭自动化的完整教程<br>从装 Docker 开始，含每个坑的根因<br>与可直接复制的排障命令</sub>
-
-<img src="https://img.shields.io/badge/★-2-38bdf8?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/MIT-协议-94a3b8?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/PowerShell-脚本-22d3ee?style=flat-square&labelColor=0f172a">
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**⌚**<br>
-**[huawei-health-hacs](https://github.com/JackMere/huawei-health-hacs)**
-
-<sub>健康数据 Home Assistant 集成<br>HACS 一键安装 · 身体成分传感器<br>全中文界面</sub>
-
-<img src="https://img.shields.io/badge/HACS-集成-22d3ee?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/MIT-协议-94a3b8?style=flat-square&labelColor=0f172a">
-<img src="https://img.shields.io/badge/Python-实现-6366f1?style=flat-square&labelColor=0f172a">
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 开源归档
-
-**[opensource-collection](https://github.com/JackMere/opensource-collection)** 不收藏链接，而是把每个项目**读一遍再写一篇详情页** —— 技术栈、核心功能、兼容矩阵、风险与限制、适用与不适用场景。分类采用双轴：领域（这是什么）+ 用途（拿来干什么）。
-
-<sub>收录范围覆盖开源工具、自托管服务、技术教程与资源站点；每项都标注**不适用场景**，不做单纯的星数罗列。</sub>
+## 代表作品与开源项目
 
 <div align="center">
+  <a href="https://github.com/JackMere/MoRead-Product">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-moread-dark.svg?v=1">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-moread-light.svg?v=1">
+      <img src="assets/card-moread-dark.svg?v=1" width="100%" alt="墨读 MoRead — 私域阅读伴读">
+    </picture>
+  </a>
 
-<img src="https://img.shields.io/badge/收录项目-44-6366f1?style=for-the-badge&labelColor=0f172a">
-<img src="https://img.shields.io/badge/领域分类-12-38bdf8?style=for-the-badge&labelColor=0f172a">
-<img src="https://img.shields.io/badge/用途分类-22-22d3ee?style=for-the-badge&labelColor=0f172a">
-<img src="https://img.shields.io/badge/深度详情页-44-818cf8?style=for-the-badge&labelColor=0f172a">
-
+  <sub>
+    <b>墨读直达：</b>
+    <a href="https://moread.top/app">网页版试用</a> ·
+    <a href="https://github.com/JackMere/MoRead-Product/releases/tag/v4.0.0">Android v4.0.0</a> ·
+    <a href="https://github.com/JackMere/MoRead-Product/releases/tag/harmony-v1.2.0">HarmonyOS v1.2.0</a> ·
+    <a href="https://moread.top">产品主页</a> ·
+    <a href="https://moread.top/changelog.html">更新日志</a>
+  </sub>
 </div>
 
 <br>
 
-<table>
-<tr><th align="left">#</th><th align="left">最近收录</th><th align="left">一句话定位</th></tr>
-<tr><td>44</td><td><a href="https://github.com/JackMere/opensource-collection/blob/main/docs/phonebox_2026-11-30.md">phonebox</a></td><td>闲置安卓手机变电脑副屏与触控控制台，141 组件无云端</td></tr>
-<tr><td>43</td><td><a href="https://github.com/JackMere/opensource-collection/blob/main/docs/TwinDesk_2026-11-29.md">TwinDesk</a></td><td>全平台键鼠共享与手机互联，把多款同类工具合并成一个应用</td></tr>
-<tr><td>42</td><td><a href="https://github.com/JackMere/opensource-collection/blob/main/docs/Kazumi_2026-11-28.md">Kazumi</a></td><td>规则驱动的番剧采集播放器，支持实时超分</td></tr>
-<tr><td>41</td><td><a href="https://github.com/JackMere/opensource-collection/blob/main/docs/LibreTV-for-HarmonyOS_2026-11-28.md">LibreTV for HarmonyOS</a></td><td>鸿蒙原生客户端，多源聚合 + 换源测速</td></tr>
-<tr><td>40</td><td><a href="https://github.com/JackMere/opensource-collection/blob/main/docs/THLRedGuo_2026-11-28.md">THLRedGuo</a></td><td>全平台短剧聚合播放器，鸿蒙端签名包开箱即用</td></tr>
-<tr><td>39</td><td><a href="https://github.com/JackMere/opensource-collection/blob/main/docs/graphify_2026-11-27.md">graphify</a></td><td>把代码库连同文档、SQL、配置转成可查询的知识图谱</td></tr>
-</table>
+<div align="center">
+  <a href="https://github.com/JackMere/flowbench-public">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-flowbench-dark.svg?v=1">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-flowbench-light.svg?v=1">
+      <img src="assets/card-flowbench-dark.svg?v=1" width="49%" alt="FlowBench — AI 协作式个人工作台">
+    </picture>
+  </a>
+  <a href="https://github.com/JackMere/opensource-collection">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-collection-dark.svg?v=1">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-collection-light.svg?v=1">
+      <img src="assets/card-collection-dark.svg?v=1" width="49%" alt="opensource-collection — 开源项目归档库">
+    </picture>
+  </a>
+  <br>
+  <a href="https://github.com/JackMere/huawei-health-hacs">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-huawei-dark.svg?v=1">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-huawei-light.svg?v=1">
+      <img src="assets/card-huawei-dark.svg?v=1" width="49%" alt="huawei-health-hacs — 华为运动健康 HACS 集成">
+    </picture>
+  </a>
+  <a href="https://github.com/JackMere/hermes-migpt-home-assistant">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-hermes-dark.svg?v=1">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-hermes-light.svg?v=1">
+      <img src="assets/card-hermes-dark.svg?v=1" width="49%" alt="hermes-migpt-home-assistant — 小爱同学 × Hermes Agent × HA 接入教程">
+    </picture>
+  </a>
+</div>
 
 <br>
 
-## 技术栈
+## 工程焦点
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pillars-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pillars-light.svg?v=1">
+    <img src="assets/pillars-dark.svg?v=1" width="100%" alt="工程方向与方法论：业务系统测试产品研发 / 信创环境适配 / AI Agent 工程 / 全端产品与自动化">
+  </picture>
+</div>
 
-<sub><b>语言与框架</b></sub><br><img src="https://img.shields.io/badge/Java-6366f1?style=for-the-badge&logo=openjdk&logoColor=white"><img src="https://img.shields.io/badge/Python-6366f1?style=for-the-badge&logo=python&logoColor=white"><img src="https://img.shields.io/badge/Go-6366f1?style=for-the-badge&logo=go&logoColor=white"><img src="https://img.shields.io/badge/C%2B%2B-6366f1?style=for-the-badge&logo=cplusplus&logoColor=white"><img src="https://img.shields.io/badge/Vue-6366f1?style=for-the-badge&logo=vuedotjs&logoColor=white"><img src="https://img.shields.io/badge/Flask-6366f1?style=for-the-badge&logo=flask&logoColor=white"><img src="https://img.shields.io/badge/Shell-6366f1?style=for-the-badge&logo=gnubash&logoColor=white">
+<br>
 
-<sub><b>数据与存储</b></sub><br><img src="https://img.shields.io/badge/MySQL-38bdf8?style=for-the-badge&logo=mysql&logoColor=white"><img src="https://img.shields.io/badge/Redis-38bdf8?style=for-the-badge&logo=redis&logoColor=white"><img src="https://img.shields.io/badge/SQL-38bdf8?style=for-the-badge"><img src="https://img.shields.io/badge/数据迁移-38bdf8?style=for-the-badge">
+## 开源归档精选
 
-<sub><b>环境与基础设施</b></sub><br><img src="https://img.shields.io/badge/Linux-22d3ee?style=for-the-badge&logo=linux&logoColor=white"><img src="https://img.shields.io/badge/ARM64-22d3ee?style=for-the-badge"><img src="https://img.shields.io/badge/Docker-22d3ee?style=for-the-badge&logo=docker&logoColor=white"><img src="https://img.shields.io/badge/Nginx-22d3ee?style=for-the-badge&logo=nginx&logoColor=white"><img src="https://img.shields.io/badge/Git-22d3ee?style=for-the-badge&logo=git&logoColor=white"><img src="https://img.shields.io/badge/离线部署-22d3ee?style=for-the-badge">
+**[opensource-collection](https://github.com/JackMere/opensource-collection)** 不做链接堆砌，而是把每个项目读完再写一篇深度详情页 —— 拆清技术栈、兼容矩阵、风险限制与**不适用场景**。目前已收录 **43 个项目**（覆盖 **12 个领域** · **21 类用途**）。
 
-<sub><b>AI 与自动化</b></sub><br><img src="https://img.shields.io/badge/LLM-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/MCP-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/RAG-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/知识图谱-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/Agent-818cf8?style=for-the-badge"><img src="https://img.shields.io/badge/Home%20Assistant-818cf8?style=for-the-badge&logo=homeassistant&logoColor=white">
+| # | 最近收录 | 一句话定位 |
+|---:|---|---|
+| 43 | [TwinDesk](https://github.com/JackMere/opensource-collection/blob/main/docs/TwinDesk_2026-11-29.md) | 全平台键鼠共享与手机互联，把多款同类工具合并成一个应用 |
+| 42 | [Kazumi](https://github.com/JackMere/opensource-collection/blob/main/docs/Kazumi_2026-11-28.md) | 规则驱动的番剧采集播放器，支持实时超分 |
+| 41 | [LibreTV for HarmonyOS](https://github.com/JackMere/opensource-collection/blob/main/docs/LibreTV-for-HarmonyOS_2026-11-28.md) | 鸿蒙原生客户端，多源聚合 + 换源测速 |
+| 40 | [THLRedGuo](https://github.com/JackMere/opensource-collection/blob/main/docs/THLRedGuo_2026-11-28.md) | 全平台短剧聚合播放器，鸿蒙端签名包开箱即用 |
+| 39 | [graphify](https://github.com/JackMere/opensource-collection/blob/main/docs/graphify_2026-11-27.md) | 把代码库连同文档、SQL、配置转成可查询的知识图谱 |
+| 38 | [CLIProxyAPI](https://github.com/JackMere/opensource-collection/blob/main/docs/CLIProxyAPI_2026-11-24.md) | 把 CLI 订阅额度包装成 OpenAI / Gemini / Claude 兼容 API |
 
+<sub>查看完整索引与双轴分类 → <a href="https://github.com/JackMere/opensource-collection">JackMere/opensource-collection</a></sub>
+
+<br>
+
+## 技术版图
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=1">
+    <img src="assets/stack-dark.svg?v=1" width="100%" alt="技术栈与工程版图">
+  </picture>
 </div>
 
 ---
 
 <div align="center">
 
-<sub>业务讲清楚，代码才能落到实处。</sub>
+<sub>业务讲清楚，工程做扎实，想法做成天天能用的产品。</sub>
 
 </div>
