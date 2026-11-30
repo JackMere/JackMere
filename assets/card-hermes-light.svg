@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="240" viewBox="0 0 588 240" fill="none" role="img" aria-label="hermes-migpt-home-assistant">
+  <defs>
+    <radialGradient id="bc-g-hermes-light" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0891b2" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="bc-c-hermes-light">
+      <rect width="588" height="240" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bc-c-hermes-light)">
+    <rect width="588" height="240" rx="18" fill="#ffffff"/>
+    <circle cx="520" cy="24" r="190" fill="url(#bc-g-hermes-light)"/>
+    <rect x="34" y="0" width="110" height="3.5" rx="1.75" fill="#0891b2"/>
+
+    <rect x="34" y="30" width="162.7" height="28" rx="14" fill="#0891b2" fill-opacity="0.10" stroke="#0891b2" stroke-opacity="0.32"/>
+<text x="115.4" y="48.4" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600" fill="#155e75">AUTOMATION · GUIDE</text>
+    <text x="554" y="50" text-anchor="end" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#475569">↗</text>
+
+    <text x="34" y="102" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" fill="#0f172a">hermes-migpt-home-assistant</text>
+    <text x="34" y="136" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="16" fill="#334155">小爱同学 × Hermes Agent × HA 实战</text>
+    <text x="34" y="162" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="16" fill="#475569">云端 AI 接入家庭自动化 · 含全量坑因与部署脚本</text>
+
+    <rect x="34" y="182" width="99.7" height="30" rx="15" fill="#0891b2" fill-opacity="0.10" stroke="#0891b2" stroke-opacity="0.32"/>
+<text x="83.9" y="201.7" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#155e75">PowerShell</text>
+    <rect x="142.7" y="182" width="73.7" height="30" rx="15" fill="#0284c7" fill-opacity="0.10" stroke="#0284c7" stroke-opacity="0.32"/>
+<text x="179.5" y="201.7" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#075985">Docker</text>
+    <rect x="225.4" y="182" width="46" height="30" rx="15" fill="#d97706" fill-opacity="0.10" stroke="#d97706" stroke-opacity="0.32"/>
+<text x="248.4" y="201.7" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#92400e">★ 2</text>
+    <rect x="280.4" y="182" width="51.2" height="30" rx="15" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-opacity="0.32"/>
+<text x="306" y="201.7" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#065f46">MIT</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="586.5" height="238.5" rx="17.5" fill="none" stroke="#e2e8f0" stroke-width="1.3"/>
+</svg>
